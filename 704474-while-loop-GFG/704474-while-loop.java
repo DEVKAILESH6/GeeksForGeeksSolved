@@ -4,10 +4,11 @@ class GFG {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int x = sc.nextInt();
-        while(x >= 0)
+        int i = 0;
+        while(i <= x)
         {
-            System.out.print(x+" ");
-            x--;
+            System.out.print(i+" ");
+            i++;
         }
         
     }
